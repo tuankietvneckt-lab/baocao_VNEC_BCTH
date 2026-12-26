@@ -409,7 +409,7 @@ body.dark .layout-meta b{color:#cbd5e1}
       <div class="brand-mark" style="font-size:10.5px;letter-spacing:.4px">VNEC</div>
       <div class="brand-txt">
         <div class="brand-title-row">
-          <h1><span class="brand-title-full" style="font-weight:800;color:var(--ink)">BÁO CÁO THI CÔNG KHU 02 - 03 NHÀ THẦU VNEC</span><span class="brand-title-short" style="font-weight:800;color:var(--ink)">BC TC KHU 01 - VNEC</span></h1>
+          <h1><span class="brand-title-full" style="font-weight:800;color:var(--ink)">BÁO CÁO THI CÔNG KHU 02 - 03 NHÀ THẦU VNEC</span><span class="brand-title-short" style="font-weight:800;color:var(--ink)">BC TC KHU 02 - 03 VNEC</span></h1>
           <span id="liveClock" class="live-clock" title="Ngày giờ hiện tại">--/--/---- --:--:--</span>
           <span id="roBadge" class="ro-badge" title="Chế độ chỉ xem – không thể đánh dấu hay chỉnh sửa">CHỈ XEM</span>
           <span id="adminBadge" class="admin-badge admin-only" title="Đang ở chế độ quản trị – có thể chỉnh sửa">ADMIN</span>
@@ -2532,7 +2532,7 @@ window.VNEC_DATA = {"app":"VNEC-BCTH","version":1,"generated":"2026-12-26","layo
     const lt = $('#legendTitle'); if (lt) lt.textContent = `Chú thích · ${CFG.title}`;
     const lk = $('#layersKicker'); if (lk) lk.textContent = `Lớp hiển thị · ${CFG.title}`;
     const mk = $('#summaryKicker'); if (mk) mk.textContent = `Lũy kế đã thi công · ${CFG.title}`;
-    document.title = `BÁO CÁO THI CÔNG KHU 01 - NHÀ THẦU VNEC · ${CFG.title}`;
+    document.title = `BÁO CÁO THI CÔNG KHU 02 - 03 NHÀ THẦU VNEC · ${CFG.title}`;
   }
 
   function renderLayerToggles() {
@@ -2896,7 +2896,7 @@ window.VNEC_DATA = {"app":"VNEC-BCTH","version":1,"generated":"2026-12-26","layo
     ctx.fillStyle = grd; rrect(ctx, 15, 14, 13, 13, 2.6); ctx.fill();
     const layNo = (CFG.order != null ? CFG.order + 1 : 1);
     txt(ctx, 'VNEC', 21.5, 21.9, 2.75, '#ffffff', 800, 'center');
-    txt(ctx, 'BÁO CÁO THI CÔNG KHU 01 - NHÀ THẦU VNEC', 31.5, 20.3, 5.2, '#0f172a', 800);
+    txt(ctx, 'BÁO CÁO THI CÔNG KHU 02 - 03 NHÀ THẦU VNEC', 31.5, 20.3, 5.2, '#0f172a', 800);
     txt(ctx, `Mặt bằng ${layNo}: ${CFG.title} — ${CFG.sub} · Sơ đồ tổng thể & bảng khối lượng`, 31.5, 26.2, 2.95, '#64748b', 600);
     txt(ctx, `Ngày xuất: ${nowDisplay()}`, 405, 19.1, 3.05, '#334155', 700, 'right');
     txt(ctx, 'Đơn vị: mét (m) · Hệ tọa độ theo bản vẽ gốc · Khổ A3 ngang', 405, 24.6, 2.65, '#64748b', 600, 'right');
@@ -3050,7 +3050,7 @@ window.VNEC_DATA = {"app":"VNEC-BCTH","version":1,"generated":"2026-12-26","layo
     }
 
     // footer
-    txt(ctx, `BÁO CÁO THI CÔNG KHU 01 - NHÀ THẦU VNEC · Mặt bằng ${layNo}: ${CFG.title} · Sơ đồ thi công & khối lượng`, 15, 285.2, 2.25, '#94a3b8', 600);
+    txt(ctx, `BÁO CÁO THI CÔNG KHU 02 - 03 NHÀ THẦU VNEC · Mặt bằng ${layNo}: ${CFG.title} · Sơ đồ thi công & khối lượng`, 15, 285.2, 2.25, '#94a3b8', 600);
     txt(ctx, `Xuất từ báo cáo trực tuyến · ${nowDisplay()} · Trang 1/1`, 405, 285.2, 2.25, '#94a3b8', 600, 'right');
 
     return canvas;
@@ -3070,15 +3070,15 @@ window.VNEC_DATA = {"app":"VNEC-BCTH","version":1,"generated":"2026-12-26","layo
       const tag = EXPORT_TAGS[activeKey] || String(activeKey || 'MAT_BANG').toUpperCase();
       if (kind === 'png') {
         const blob = await new Promise((res, rej) => canvas.toBlob(b => b ? res(b) : rej(new Error('Không tạo được PNG (có thể thiếu bộ nhớ).')), 'image/png'));
-        downloadBlob(blob, `BC_THI_CONG_KHU01_VNEC_${tag}_${stamp}.png`);
+        downloadBlob(blob, `BC_THI_CONG_KHU02-03_VNEC_${tag}_${stamp}.png`);
         toast(`Đã xuất ảnh PNG A3 (4961 × 3508 px) — mặt bằng ${CFG.title}.`, 'ok', 2400);
       } else {
         if (!window.jspdf || !window.jspdf.jsPDF) throw new Error('Không tìm thấy thư viện jsPDF.');
         const pdf = new window.jspdf.jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a3', compress: true });
         const jpg = canvas.toDataURL('image/jpeg', 0.95);
         pdf.addImage(jpg, 'JPEG', 0, 0, 420, 297, undefined, 'FAST');
-        pdf.setProperties({ title: `BAO CAO THI CONG KHU 01 - NHA THAU VNEC - ${tag}`, subject: 'Bảng khối lượng đã thi công', creator: 'VNEC viewer' });
-        pdf.save(`BC_THI_CONG_KHU01_VNEC_${tag}_${stamp}.pdf`);
+        pdf.setProperties({ title: `BAO CAO THI CONG KHU 02 - 03 NHA THAU VNEC - ${tag}`, subject: 'Bảng khối lượng đã thi công', creator: 'VNEC viewer' });
+        pdf.save(`BC_THI_CONG_KHU02-03_VNEC_${tag}_${stamp}.pdf`);
         toast(`Đã xuất file PDF A3 ngang — mặt bằng ${CFG.title}.`, 'ok', 2400);
       }
       canvas.width = 0; canvas.height = 0;
