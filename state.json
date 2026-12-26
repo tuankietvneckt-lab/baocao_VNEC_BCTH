@@ -1,0 +1,178 @@
+{
+ "app": "VNEC-BCTH-thi-cong",
+ "version": 4,
+ "combined": true,
+ "layoutOrder": [
+  "cs",
+  "ttll",
+  "tt"
+ ],
+ "exportedAt": "2026-12-26T03:42:29.860Z",
+ "publishedAt": "2026-12-26T03:42:29.860Z",
+ "publishedBy": "admin",
+ "totals": {
+  "done": 0,
+  "total": 4534,
+  "pct": 0
+ },
+ "layouts": {
+  "cs": {
+   "app": "VNEC-BCTH-thi-cong",
+   "version": 4,
+   "layout": "cs",
+   "layoutTitle": "CHIẾU SÁNG",
+   "source": "CHIẾU SÁNG.dwg",
+   "exportedAt": "2026-12-26T03:42:29.860Z",
+   "pipeSegmentLenM": 20,
+   "pipeParentCount": 0,
+   "objectCount": 1421,
+   "doneCount": 0,
+   "donePct": 0,
+   "todayDate": "2026-12-26",
+   "todayCount": 0,
+   "todayPct": 0,
+   "done": [],
+   "today": [],
+   "stats": {
+    "total": 1421,
+    "done": 0,
+    "today": 0,
+    "layers": [
+     {
+      "key": "CHIEUSANG",
+      "done": 0,
+      "today": 0,
+      "total": 1421
+     }
+    ],
+    "types": {
+     "CHIEUSANG/den12m": {
+      "key": "den12m",
+      "label": "Đèn đơn 10 m",
+      "unit": "cái",
+      "done": 0,
+      "today": 0,
+      "total": 1006
+     },
+     "CHIEUSANG/dendoi_10m": {
+      "key": "dendoi_10m",
+      "label": "Đèn đôi 10 m",
+      "unit": "cái",
+      "done": 0,
+      "today": 0,
+      "total": 141
+     },
+     "CHIEUSANG/don8": {
+      "key": "don8",
+      "label": "Đèn đơn 8 m",
+      "unit": "cái",
+      "done": 0,
+      "today": 0,
+      "total": 274
+     }
+    }
+   }
+  },
+  "ttll": {
+   "app": "VNEC-BCTH-thi-cong",
+   "version": 4,
+   "layout": "ttll",
+   "layoutTitle": "THÔNG TIN LIÊN LẠC",
+   "source": "THÔNG TIN LIÊN LẠC.dwg",
+   "exportedAt": "2026-12-26T03:42:29.860Z",
+   "pipeSegmentLenM": 20,
+   "pipeParentCount": 143,
+   "objectCount": 2331,
+   "doneCount": 0,
+   "donePct": 0,
+   "todayDate": "2026-12-26",
+   "todayCount": 0,
+   "todayPct": 0,
+   "done": [],
+   "today": [],
+   "stats": {
+    "total": 2331,
+    "done": 0,
+    "today": 0,
+    "layers": [
+     {
+      "key": "TTLL",
+      "done": 0,
+      "today": 0,
+      "total": 2331
+     }
+    ],
+    "types": {
+     "TTLL/hogattll": {
+      "key": "hogattll",
+      "label": "Hố ga TTLL",
+      "unit": "cái",
+      "done": 0,
+      "today": 0,
+      "total": 193
+     },
+     "TTLL/pipe": {
+      "key": "pipe",
+      "label": "Tuyến ống TTLL",
+      "unit": "m",
+      "done": 0,
+      "today": 0,
+      "total": 2138,
+      "lenM": 42173.47,
+      "doneLengthM": 0,
+      "todayLengthM": 0
+     }
+    }
+   }
+  },
+  "tt": {
+   "app": "VNEC-BCTH-thi-cong",
+   "version": 4,
+   "layout": "tt",
+   "layoutTitle": "TRUNG THẾ",
+   "source": "TRUNG THẾ.dwg",
+   "exportedAt": "2026-12-26T03:42:29.860Z",
+   "pipeSegmentLenM": 20,
+   "pipeParentCount": 0,
+   "objectCount": 782,
+   "doneCount": 0,
+   "donePct": 0,
+   "todayDate": "2026-12-26",
+   "todayCount": 0,
+   "todayPct": 0,
+   "done": [],
+   "today": [],
+   "stats": {
+    "total": 782,
+    "done": 0,
+    "today": 0,
+    "layers": [
+     {
+      "key": "TRUNGTHE",
+      "done": 0,
+      "today": 0,
+      "total": 782
+     }
+    ],
+    "types": {
+     "TRUNGTHE/tru_18m": {
+      "key": "tru_18m",
+      "label": "Trụ 18 m",
+      "unit": "cái",
+      "done": 0,
+      "today": 0,
+      "total": 453
+     },
+     "TRUNGTHE/tru_14m": {
+      "key": "tru_14m",
+      "label": "Trụ 14 m",
+      "unit": "cái",
+      "done": 0,
+      "today": 0,
+      "total": 329
+     }
+    }
+   }
+  }
+ }
+}
